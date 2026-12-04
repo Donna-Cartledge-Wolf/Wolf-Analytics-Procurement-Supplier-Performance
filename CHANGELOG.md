@@ -1,6 +1,6 @@
 # Change history
 
-## 1.0.0 — 2026-12-04 (prepared release)
+## 1.0.0 - 2026-12-04 (prepared release)
 
 - Synthetic procurement dataset, relational schema and transactional seed.
 - Supplier scorecard, executive KPI reconciliation, monthly delivery and issue analysis.
