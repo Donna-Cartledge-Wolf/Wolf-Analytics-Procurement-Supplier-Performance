@@ -65,6 +65,18 @@ Python compares SQL results against reference CSVs by primary key and normalized
 
 The four dashboards use coordinated branding, a fixed 1200 × 800 layout, reference lines and contextual tooltips. The public workbook can be viewed without signing in.
 
+### Dashboard previews
+
+![Executive Procurement Overview](images/01_Executive_Overview.png)
+
+**Additional dashboard previews:**
+
+- [Procurement & Fulfillment](images/02_Procurement_Fulfillment.png)
+- [Supplier Risk Management](images/03_Supplier_Risk_Management.png)
+- [Supplier Quality Analysis](images/04_Supplier_Quality_Analysis.png)
+
+These static previews are cropped from the published Tableau dashboards. Use the Tableau Public link above to explore the interactive workbook.
+
 ## Quality assurance and data integrity
 
 The repository contains 12 numbered SQL scripts, including an optional backup verification script, and one Python SQL extraction/validation script. The reference files and supplied SQL CSV exports agree across **12,144 field values**, after numeric normalization. Independent offline recalculation also reproduces the supplier scorecard, Pareto and headline KPIs.
