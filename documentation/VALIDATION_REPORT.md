@@ -10,17 +10,17 @@ The supplied archive was inspected and CSV values were independently reconciled 
 
 | Check | Result |
 |---|---|
-| SQL seed vendor rows match source | PASS — 8 |
-| SQL seed order rows match source | PASS — 1,200 |
+| SQL seed vendor rows match source | PASS - 8 |
+| SQL seed order rows match source | PASS - 1,200 |
 | Unique vendor and order IDs | PASS |
 | All order vendor IDs exist in master | PASS |
 | Valid quantities and nonnegative costs | PASS |
 | Date chronology and delivery/status consistency | PASS |
-| Vendor master source vs. SQL export | PASS — 32 fields |
-| Purchase order source vs. SQL export | PASS — 12,000 fields |
-| Scorecard source vs. SQL export | PASS — 112 fields |
-| Independently recalculated supplier scorecard | PASS — all 8 rows |
-| Independently recalculated Pareto output | PASS — all 4 rows |
+| Vendor master source vs. SQL export | PASS - 32 fields |
+| Purchase order source vs. SQL export | PASS - 12,000 fields |
+| Scorecard source vs. SQL export | PASS - 112 fields |
+| Independently recalculated supplier scorecard | PASS - all 8 rows |
+| Independently recalculated Pareto output | PASS - all 4 rows |
 
 Total reference-to-export comparison: **12,144 field values; zero differences after numeric normalization.**
 
