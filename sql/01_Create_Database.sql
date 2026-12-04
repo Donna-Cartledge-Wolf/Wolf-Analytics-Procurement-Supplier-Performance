@@ -1,0 +1,2 @@
+CREATE DATABASE WolfAnalytics_Procurement;
+GO

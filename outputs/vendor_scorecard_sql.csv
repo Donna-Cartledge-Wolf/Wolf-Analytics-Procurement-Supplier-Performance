@@ -1,0 +1,9 @@
+﻿vendor_id,vendor_name,category,total_orders,delivered_orders,open_orders,cancelled_orders,overdue_open_orders,on_time_orders,on_time_pct,unit_fill_pct,received_value_usd,target_pct,sla_status
+1,Alder Animal Supply,Supplies,153,142,6,5,3,134,94.37,99.93,628069.18,95.00,ACTION
+2,Birch Pet Distribution,Nutrition,153,141,8,4,7,126,89.36,98.59,673798.46,95.00,ACTION
+3,Cedar Veterinary Products,Supplies,144,132,6,6,3,127,96.21,99.05,547844.19,95.00,MEETS TARGET
+4,Fern Fulfillment,Accessories,160,149,6,5,2,117,78.52,99.74,638578.98,95.00,ACTION
+5,Maple Pet Logistics,Nutrition,139,130,4,5,3,116,89.23,99.15,590470.62,95.00,ACTION
+6,Oak Animal Care,Hygiene,170,158,6,6,4,147,93.04,98.78,744870.71,95.00,ACTION
+7,Pine Veterinary Supply,Hygiene,144,139,3,2,0,97,69.78,99.76,671485.64,95.00,ACTION
+8,Willow Pet Wholesale,Accessories,137,128,8,1,5,112,87.50,99.79,549161.27,95.00,ACTION

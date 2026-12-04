@@ -1,0 +1,5 @@
+﻿issue_category,issue_occurrences,total_occurrences,issue_pct,cumulative_occurrences,cumulative_pct
+carrier delay,56,196,28.57,56,28.57
+short shipment,53,196,27.04,109,55.61
+stockout,53,196,27.04,162,82.65
+processing delay,34,196,17.35,196,100
