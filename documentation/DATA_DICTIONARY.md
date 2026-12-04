@@ -2,7 +2,7 @@
 
 Snapshot: 2026-11-22. Source files use UTF-8 CSV; blank delivery dates and issue reasons map to SQL NULL. The data represent fictional vendors and transactions.
 
-## Vendor master — `data/vendors.csv`, `dbo.vendors`
+## Vendor master - `data/vendors.csv`, `dbo.vendors`
 
 | Field | SQL type | Meaning |
 |---|---|---|
@@ -11,7 +11,7 @@ Snapshot: 2026-11-22. Source files use UTF-8 CSV; blank delivery dates and issue
 | category | NVARCHAR(50) | Supplier product category |
 | on_time_target | DECIMAL(5,4) | SLA target as a fraction, 0–1; 0.95 in this dataset |
 
-## Purchase orders — `data/purchase_orders.csv`, `dbo.purchase_orders`
+## Purchase orders - `data/purchase_orders.csv`, `dbo.purchase_orders`
 
 | Field | SQL type | Meaning |
 |---|---|---|
@@ -26,7 +26,7 @@ Snapshot: 2026-11-22. Source files use UTF-8 CSV; blank delivery dates and issue
 | status | NVARCHAR(20) | Delivered, Open or Cancelled |
 | issue_reason | NVARCHAR(100), nullable | Recorded issue reason or status-related explanation; multiple issues may be separated by semicolons |
 
-## Supplier scorecard — `data/vendor_scorecard.csv`, `dbo.vw_vendor_scorecard`, `outputs/vendor_scorecard_sql.csv`
+## Supplier scorecard - `data/vendor_scorecard.csv`, `dbo.vw_vendor_scorecard`, `outputs/vendor_scorecard_sql.csv`
 
 | Field | Definition |
 |---|---|
@@ -45,7 +45,7 @@ Snapshot: 2026-11-22. Source files use UTF-8 CSV; blank delivery dates and issue
 
 Percent fields are percentage points (e.g., 95.00, not 0.95); convert to fractions before applying Tableau's percentage formatting if needed. Ratios with zero denominators are NULL.
 
-## Pareto output — `outputs/supplier_issue_pareto_sql.csv`
+## Pareto output - `outputs/supplier_issue_pareto_sql.csv`
 
 | Field | Definition |
 |---|---|
