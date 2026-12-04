@@ -1,8 +1,14 @@
+<p align="center">
+  <img src="images/Wolf_Analytics_Logo_LinkedIn_GitHub.png"
+       alt="Wolf Analytics Logo"
+       width="160">
+</p>
+
 # Wolf Analytics | Procurement & Supplier Performance Analytics
 
 **SQL Server · T-SQL · Python · Tableau · Supplier quality and continuous improvement**
 
-An independent business intelligence demonstration for a fictional veterinary supply network. This project connects relational database design, source-data validation, procurement analytics and executive reporting to support supplier oversight and operational decision-making.
+An independent business intelligence demonstration for a fictional veterinary supply network. This project connects relational database design, source-data validation, procurement analytics and executive reporting to support supplier oversight and operational decision making.
 
 **[Explore the four interactive dashboards on Tableau Public](https://public.tableau.com/app/profile/donna.cartledge.wolf/viz/WolfAnalyticsProcurementSupplierPerformanceAnalytics/01-ExecutiveOverview)**
 
@@ -44,7 +50,7 @@ flowchart LR
     F --> G
 ```
 
-The project uses a vendor master and purchase-order transaction table linked by vendor ID. SQL constraints protect keys, quantities, dates and status values. The scorecard view aggregates supplier performance, and separate SQL queries reconcile monthly delivery, reported issues, executive KPIs and order status.
+The project uses a vendor master and purchase order (PO) transaction table linked by vendor ID. SQL constraints protect keys, quantities, dates and status values. The scorecard view aggregates supplier performance, and separate SQL queries reconcile monthly delivery, reported issues, executive KPIs and order status.
 
 Python compares SQL results against reference CSVs by primary key and normalized field values before exporting Tableau-ready data. The Pareto export is produced separately using T-SQL.
 
@@ -115,6 +121,6 @@ CHANGELOG.md
 
 ## Author
 
-Donna Cartledge Wolf | Wolf Analytics
+Donna Cartledge Wolf, PhD | Wolf Analytics
 
-Independent scientific and business data analytics portfolio project. Synthetic demonstration data only. Findings illustrate decision-support techniques rather than actual supplier performance or realized business improvements.
+Independent scientific and business data analytics portfolio project. Synthetic (mock) demonstration data only. Findings illustrate decision support techniques rather than actual supplier performance or realized business improvements.
