@@ -1,0 +1,24 @@
+# Local database backups and development artifacts
+backups/
+*.bak
+*.mdf
+*.ldf
+*.sqlite
+*.sqlite3
+tableau/
+data/Wolf_Analytics_SQL_Vendor_Performance_Starter/
+sql/*Pending_Review.sql
+outputs/QC_Export_Test.csv
+
+# Credentials and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.vs/
+Thumbs.db
+.DS_Store
